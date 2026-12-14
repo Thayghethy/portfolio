@@ -162,6 +162,27 @@
     opacity: 0.9;
 }
 
+.recursos {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.recursos li {
+    position: relative;
+    padding-left: 24px;
+    line-height: 1.4;
+}
+
+.recursos li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+}
+
 .destaque_link {
     display: inline-block;
     margin-top: 8px;

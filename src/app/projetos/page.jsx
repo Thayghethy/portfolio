@@ -85,10 +85,16 @@ export default function Projetos() {
                         <span className={estilos.selo}>★ Projeto em destaque</span>
                         <h2 id="juliloja-titulo">JuliLoja</h2>
                         <p>
-                            Loja virtual completa e publicada em produção, com domínio próprio. Um projeto real,
-                            pensado para oferecer aos clientes uma experiência de compra online simples, rápida e
-                            responsiva em qualquer dispositivo.
+                            E-commerce de roupas femininas e infantis, publicado em produção com domínio próprio.
+                            Um projeto real, com a loja para os clientes e um painel administrativo completo para a
+                            gestão do negócio.
                         </p>
+                        <ul className={estilos.recursos}>
+                            <li>Checkout integrado para finalizar compras online</li>
+                            <li>Painel admin para cadastro de produtos</li>
+                            <li>Controle de estoque</li>
+                            <li>Controle financeiro</li>
+                        </ul>
                         <a
                             className={estilos.destaque_link}
                             href="https://juliloja.com"
@@ -115,7 +121,7 @@ export default function Projetos() {
                             </div>
                             <div className={estilos.janela_conteudo}>
                                 <span className={estilos.janela_marca}>JuliLoja</span>
-                                <span className={estilos.janela_sub}>Loja virtual</span>
+                                <span className={estilos.janela_sub}>Moda feminina e infantil</span>
                             </div>
                         </div>
                     </a>
