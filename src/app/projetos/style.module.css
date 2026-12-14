@@ -96,3 +96,147 @@
     background-color: var(--preto);
     color: var(--branco);
 }
+
+/* Projeto em destaque */
+.destaque {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: clamp(24px, 4vw, 56px);
+    padding: clamp(28px, 5vw, 56px);
+    margin-bottom: clamp(40px, 6vw, 64px);
+    border-radius: 30px;
+    background-color: var(--preto);
+    color: var(--branco);
+}
+
+.destaque_texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.selo {
+    padding: 6px 14px;
+    border: 1px solid var(--branco);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.destaque h2 {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.destaque p {
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.destaque_link {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 24px;
+    border: 2px solid var(--branco);
+    border-radius: 10px;
+    background-color: var(--branco);
+    color: var(--preto);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.destaque_link:hover {
+    background-color: var(--preto);
+    color: var(--branco);
+}
+
+.destaque_visual {
+    display: block;
+    text-decoration: none;
+}
+
+.janela {
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--branco);
+    color: var(--preto);
+    box-shadow: 0 20px 50px rgba(255, 255, 255, 0.08);
+    transition: transform 0.4s ease;
+}
+
+.destaque_visual:hover .janela {
+    transform: translateY(-6px) rotate(-1deg);
+}
+
+.janela_barra {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 14px;
+    background-color: #eee;
+}
+
+.janela_barra > span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #bbb;
+}
+
+.janela_url {
+    flex: 1;
+    margin-left: 8px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background-color: var(--branco);
+    font-size: 0.8rem;
+    color: var(--cinza);
+}
+
+.janela_conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    aspect-ratio: 16 / 10;
+    padding: 24px;
+    text-align: center;
+}
+
+.janela_marca {
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 800;
+}
+
+.janela_sub {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--cinza);
+}
+
+.subtitulo {
+    font-size: clamp(1.4rem, 2.5vw, 1.75rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+    .destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .destaque_visual {
+        order: -1;
+    }
+}

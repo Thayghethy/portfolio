@@ -51,6 +51,49 @@ export default function Projetos() {
         <section className={estilos.section}>
             <div className={estilos.container}>
                 <h1 className={estilos.titulo_projetos}>PROJETOS</h1>
+
+                <article className={estilos.destaque} id="juliloja" aria-labelledby="juliloja-titulo">
+                    <div className={estilos.destaque_texto}>
+                        <span className={estilos.selo}>★ Projeto em destaque</span>
+                        <h2 id="juliloja-titulo">JuliLoja</h2>
+                        <p>
+                            Loja virtual completa e publicada em produção, com domínio próprio. Um projeto real,
+                            pensado para oferecer aos clientes uma experiência de compra online simples, rápida e
+                            responsiva em qualquer dispositivo.
+                        </p>
+                        <a
+                            className={estilos.destaque_link}
+                            href="https://juliloja.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visitar juliloja.com <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <a
+                        className={estilos.destaque_visual}
+                        href="https://juliloja.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        tabIndex={-1}
+                        aria-hidden="true"
+                    >
+                        <div className={estilos.janela}>
+                            <div className={estilos.janela_barra}>
+                                <span />
+                                <span />
+                                <span />
+                                <div className={estilos.janela_url}>juliloja.com</div>
+                            </div>
+                            <div className={estilos.janela_conteudo}>
+                                <span className={estilos.janela_marca}>JuliLoja</span>
+                                <span className={estilos.janela_sub}>Loja virtual</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <h2 className={estilos.subtitulo}>Outros projetos</h2>
                 <ul className={estilos.projetos_conteudo}>
                     {projetos.map(({ id, icone, titulo, descricao, site, codigo }) => (
                         <li key={id} id={id} className={estilos.projetos}>
