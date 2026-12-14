@@ -1,45 +1,62 @@
-/* SEÇÃO SOBRE */
 .sobre {
-    background-color: black;
-    max-width: 100vw;
-    margin: 0 auto 0 auto;
-    height: 100vh;
-    text-align: center;
+    flex: 1;
     display: flex;
-    flex-direction: column;
-    overflow-y: hidden;
-    justify-content: center;
     align-items: center;
+    background-color: var(--preto);
+    color: var(--branco);
+    padding: clamp(40px, 6vw, 80px) 0;
 }
 
-.sobre_titulo h1 {
-    color: white;
-    font-size: 2.5em;
-    margin: 10px auto 50px auto;
+.container {
+    width: 90%;
+    max-width: var(--largura-max);
+    margin: 0 auto;
 }
 
-.sobre_conteudo{
-    border: 1px solid white;
-    border-radius: 50px;
-    padding: 20px;
-    margin: 0 10px 0 10px;
+.sobre_titulo {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: clamp(28px, 4vw, 48px);
 }
+
+.sobre_grid {
+    display: grid;
+    grid-template-columns: minmax(220px, 360px) 1fr;
+    align-items: center;
+    gap: clamp(24px, 4vw, 56px);
+}
+
+.foto {
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.sobre_conteudo {
+    border: 1px solid var(--branco);
+    border-radius: 30px;
+    padding: clamp(20px, 4vw, 40px);
+}
+
 .sobre_conteudo p {
-    color: white;
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
     font-weight: 500;
-    line-height: 50px;
-    font-size: 1.5em;
-    margin: 0 30px 0 30px;
+    line-height: 1.75;
 }
 
-@media (max-width: 768px) {
-    .sobre{
-        margin-top: 80px;
-        margin-bottom: 50px;
+.sobre_conteudo p + p {
+    margin-top: 1em;
+}
+
+@media (max-width: 900px) {
+    .sobre_grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
     }
-    .sobre_conteudo p {
-        font-size: 1em;
-        line-height: 20px;
-        margin-bottom: 20px;
+
+    .foto {
+        max-width: 260px;
     }
 }
