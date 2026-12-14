@@ -5,10 +5,22 @@ import Cruz from "../images/cruz.png";
 import Aviao from "../images/aviao.png";
 import Cifrao from "../images/cifrao.png";
 import Som from "../images/som.svg";
+import Hamburguer from "../images/hamburguer.svg";
 
 export const metadata = { title: "Projetos" };
 
 const projetos = [
+    {
+        id: "jrburger",
+        icone: Hamburguer,
+        titulo: "JR Burger Delivery",
+        descricao:
+            "Sistema de delivery para hamburgueria: cardápio com filtros, carrinho, finalização do pedido e acompanhamento do status em tempo real.",
+        tecnologias: ["HTML", "CSS", "JavaScript"],
+        observacao: "Demonstração com dados fictícios",
+        site: "https://thayghethy.github.io/JR-burger/",
+        codigo: "https://github.com/Thayghethy/JR-burger",
+    },
     {
         id: "nelussom",
         icone: Som,
