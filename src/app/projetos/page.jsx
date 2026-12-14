@@ -14,6 +14,7 @@ const projetos = [
         titulo: "Projeto SmartFlow",
         descricao:
             "Fui um dos desenvolvedores do projeto SmartFlow, um sistema empresarial para centralização de tutoriais e procedimentos internos, além de outras funcionalidades.",
+        tecnologias: ["HTML", "CSS", "JavaScript"],
         site: "https://thayghethy.github.io/SmartFlow",
         codigo: "https://github.com/Thayghethy/SmartFlow",
     },
@@ -22,7 +23,8 @@ const projetos = [
         icone: Cruz,
         titulo: "Projeto para Clínica",
         descricao:
-            "Projeto de landing page para uma clínica médica desenvolvida durante os estudos de HTML e CSS, aplicando conhecimentos sobre responsividade, HTML semântico e clean code.",
+            "Site para uma clínica médica, com página inicial e de especialidades, desenvolvido durante os estudos de HTML e CSS, aplicando conhecimentos sobre responsividade, HTML semântico e clean code.",
+        tecnologias: ["HTML", "CSS"],
         site: "https://thayghethy.github.io/Cl-nica/",
         codigo: "https://github.com/Thayghethy/Cl-nica",
     },
@@ -32,6 +34,7 @@ const projetos = [
         titulo: "Projeto Agência de Viagens",
         descricao:
             "Projeto de website para agência de viagens, desenvolvido durante os estudos de HTML e CSS, aplicando conhecimentos sobre formulários e Flexbox.",
+        tecnologias: ["HTML", "CSS"],
         site: "https://thayghethy.github.io/Agencia-de-Viagens",
         codigo: "https://github.com/Thayghethy/Agencia-de-Viagens",
     },
@@ -40,7 +43,9 @@ const projetos = [
         icone: Cifrao,
         titulo: "Projeto Internet Banking",
         descricao:
-            "Projeto de internet banking feito por conta própria para treino de HTML, CSS e JavaScript.",
+            "Projeto de internet banking feito por conta própria para treino de HTML, CSS e JavaScript, com login, saque e extrato.",
+        tecnologias: ["HTML", "CSS", "JavaScript"],
+        observacao: "Login de teste: Rodrigo / 1234",
         site: "https://thayghethy.github.io/BancoNavBank",
         codigo: "https://github.com/Thayghethy/BancoNavBank",
     },
@@ -95,13 +100,19 @@ export default function Projetos() {
 
                 <h2 className={estilos.subtitulo}>Outros projetos</h2>
                 <ul className={estilos.projetos_conteudo}>
-                    {projetos.map(({ id, icone, titulo, descricao, site, codigo }) => (
+                    {projetos.map(({ id, icone, titulo, descricao, tecnologias, observacao, site, codigo }) => (
                         <li key={id} id={id} className={estilos.projetos}>
                             <div className={estilos.icone}>
                                 <Image src={icone} alt="" width={72} height={72} />
                             </div>
                             <h2>{titulo}</h2>
                             <p>{descricao}</p>
+                            <ul className={estilos.tags} aria-label="Tecnologias">
+                                {tecnologias.map((t) => (
+                                    <li key={t}>{t}</li>
+                                ))}
+                            </ul>
+                            {observacao && <small className={estilos.observacao}>{observacao}</small>}
                             <div className={estilos.links}>
                                 <a className={estilos.link} href={site} target="_blank" rel="noopener noreferrer">
                                     Acesse o projeto

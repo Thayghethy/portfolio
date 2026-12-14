@@ -66,6 +66,29 @@
     flex: 1;
 }
 
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+.tags li {
+    padding: 3px 10px;
+    border: 1px solid var(--preto);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.observacao {
+    padding: 6px 10px;
+    border-radius: 8px;
+    background-color: #f1f1f1;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
 .links {
     display: flex;
     flex-direction: column;
