@@ -4,10 +4,21 @@ import Lupa from "../images/lupa.jpg";
 import Cruz from "../images/cruz.png";
 import Aviao from "../images/aviao.png";
 import Cifrao from "../images/cifrao.png";
+import Som from "../images/som.svg";
 
 export const metadata = { title: "Projetos" };
 
 const projetos = [
+    {
+        id: "nelussom",
+        icone: Som,
+        titulo: "Nelu's Som Automotivo",
+        descricao:
+            "Site institucional para uma loja de som automotivo de Colombo/PR, com carrossel de fotos, vídeos dos projetos, mapa, redes sociais e marcas parceiras.",
+        tecnologias: ["HTML", "CSS", "JavaScript"],
+        site: "https://thayghethy.github.io/NelusSom/",
+        codigo: "https://github.com/Thayghethy/NelusSom",
+    },
     {
         id: "smartflow",
         icone: Lupa,
