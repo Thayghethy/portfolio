@@ -1,6 +1,6 @@
 import Image from "next/image";
 import estilos from "./style.module.css";
-import Lupa from "../images/lupa.jpg";
+import Codigo from "../images/codigo.svg";
 import Cruz from "../images/cruz.png";
 import Aviao from "../images/aviao.png";
 import Cifrao from "../images/cifrao.png";
@@ -32,14 +32,14 @@ const projetos = [
         codigo: "https://github.com/Thayghethy/NelusSom",
     },
     {
-        id: "smartflow",
-        icone: Lupa,
-        titulo: "Projeto SmartFlow",
+        id: "ths",
+        icone: Codigo,
+        titulo: "THS Software",
         descricao:
-            "Fui um dos desenvolvedores do projeto SmartFlow, um sistema empresarial para centralização de tutoriais e procedimentos internos, além de outras funcionalidades.",
+            "Site institucional da THS Software, empresa de desenvolvimento de sites e web apps, com apresentação dos serviços, portfólio de projetos e pedido de orçamento direto pelo WhatsApp.",
         tecnologias: ["HTML", "CSS", "JavaScript"],
-        site: "https://thayghethy.github.io/SmartFlow",
-        codigo: "https://github.com/Thayghethy/SmartFlow",
+        site: "https://thayghethy.github.io/THS-Software/",
+        codigo: "https://github.com/Thayghethy/THS-Software",
     },
     {
         id: "clinica",
